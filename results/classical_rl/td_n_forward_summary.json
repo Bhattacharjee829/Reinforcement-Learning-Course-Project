@@ -1,0 +1,8 @@
+{
+  "algo": "td_n_forward",
+  "n_states_visited": 377,
+  "q_mean": -41.42632163401049,
+  "q_max": 104.04439919457666,
+  "q_min": -135.35937175663605,
+  "final_avg_return_200": 234.06
+}

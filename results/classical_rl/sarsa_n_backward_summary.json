@@ -1,0 +1,8 @@
+{
+  "algo": "sarsa_n_backward",
+  "n_states_visited": 381,
+  "q_mean": -19.214297516512723,
+  "q_max": 101.52678994817107,
+  "q_min": -77.993517982033,
+  "final_avg_return_200": 234.08
+}

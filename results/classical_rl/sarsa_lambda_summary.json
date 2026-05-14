@@ -1,0 +1,8 @@
+{
+  "algo": "sarsa_lambda",
+  "n_states_visited": 382,
+  "q_mean": -23.329576744738574,
+  "q_max": 108.09940136156384,
+  "q_min": -95.81561345069578,
+  "final_avg_return_200": 233.59
+}

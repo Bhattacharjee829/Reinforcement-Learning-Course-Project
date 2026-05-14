@@ -1,0 +1,16 @@
+{
+  "model": "checkpoints/dqn_v3/best.pt",
+  "n_episodes": 100,
+  "eval_mode": "CurriculumWrapper stage=4, no shaping",
+  "goal_radius": 10.0,
+  "max_steps": 800,
+  "battery_drain": 0.001,
+  "success_rate": 0.0,
+  "collision_rate": 0.0,
+  "timeout_rate": 1.0,
+  "avg_return": -226.10452773534118,
+  "std_return": 0.02351571985179017,
+  "avg_path_length": 500.0,
+  "avg_perception_qual": 0.5,
+  "avg_energy_used": 1.0
+}

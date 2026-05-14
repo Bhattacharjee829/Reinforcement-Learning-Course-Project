@@ -1,0 +1,39 @@
+# dqn_config_v3.yaml — V3 Final (optimised for 90%+ success)
+
+env:
+  max_steps: 800
+  goal_radius: 10.0
+
+curriculum:
+  enable: true
+  success_threshold: 0.70
+  success_window: 200
+  stage_episode_thresholds: [0, 500, 1500, 3000, 6000]
+
+replay:
+  capacity: 100000
+  batch_size: 256
+  learning_starts: 1000
+
+network:
+  hidden_sizes: [256, 256]
+
+training:
+  n_episodes: 3500
+  gamma: 0.99
+  lr: 0.0003
+  grad_clip: 10.0
+  tau: 0.005
+
+exploration:
+  eps_start: 0.80
+  eps_end: 0.05
+  eps_decay: 0.9993
+
+logging:
+  log_interval: 100
+  save_interval: 500
+  checkpoint_dir: checkpoints/dqn_v3/
+  results_dir: results/dqn_v3/
+
+seed: 42

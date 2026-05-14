@@ -1,0 +1,8 @@
+{
+  "algo": "monte_carlo",
+  "n_states_visited": 379,
+  "q_mean": -69.89714441023129,
+  "q_max": 123.67634661675,
+  "q_min": -209.19173554268033,
+  "final_avg_return_200": 79.72
+}

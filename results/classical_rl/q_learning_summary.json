@@ -1,0 +1,8 @@
+{
+  "algo": "q_learning",
+  "n_states_visited": 377,
+  "q_mean": 9.296261473808316,
+  "q_max": 66.5976944439338,
+  "q_min": -11.265765612976352,
+  "final_avg_return_200": 232.2
+}

@@ -1,0 +1,9 @@
+{
+  "success_rate": 0.0,
+  "collision_rate": 1.0,
+  "avg_return": -117.78927100877186,
+  "avg_path_length": 203.33,
+  "avg_pq": 0.5159181793038108,
+  "avg_low_info": 34.57,
+  "avg_energy": 0.4066600000000004
+}
